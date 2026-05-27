@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "SHAKTI SHIELD AI",
+    "slug": "shakti-shield",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0015"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0015"
+      },
+      "package": "com.binarybeast.shaktishield",
+      "permissions": [
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "SEND_SMS",
+        "READ_PHONE_STATE"
+      ]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "SHAKTI SHIELD needs microphone to detect distress keywords and protect you.",
+        "NSLocationWhenInUseUsageDescription": "SHAKTI SHIELD needs location to send your exact position during emergencies.",
+        "NSLocationAlwaysUsageDescription": "SHAKTI SHIELD needs background location to protect you 24/7.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SHAKTI SHIELD needs location to send your position during emergencies."
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#8b5cf6"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "SHAKTI SHIELD needs your location to protect you.",
+          "locationAlwaysPermission": "SHAKTI SHIELD needs background location for 24/7 protection.",
+          "locationWhenInUsePermission": "SHAKTI SHIELD needs your location for emergency alerts."
+        }
+      ]
+    ]
+  }
+}
